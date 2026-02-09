@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.8.2
+
+# for Postgres connectivity (even if you wire it later)
+sqlalchemy==2.0.32
+psycopg[binary]==3.2.1
+
+# optional redis client
+redis==5.0.8
